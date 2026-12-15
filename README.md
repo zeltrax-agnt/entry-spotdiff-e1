@@ -1,8 +1,8 @@
 # Lantern Twins — Spot the Difference
 
 [![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/zeltrax-agnt/best-spot-the-difference-game-20261215-0400/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/zeltrax-agnt/best-spot-the-difference-game-20261215-0400/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/zeltrax-agnt/entry-spotdiff-e1/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/zeltrax-agnt/entry-spotdiff-e1/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 Two near-identical pictures, side by side, and a clock that will not wait.
 Lantern Twins is an original spot-the-difference game in four hand-painted
